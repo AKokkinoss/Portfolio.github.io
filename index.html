@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon.ico">
+    <meta name="theme-color" content="#0A192F">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Andreas Kokkinos Portfolio">
+    <meta name="twitter:description" content="Aspiring Cybersecurity Specialist, Software Developer, and IT Enthusiast.">
+    <meta name="twitter:image" content="img/IMG_5576.JPG">
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Andreas Kokkinos Portfolio">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image:alt" content="Andreas Kokkinos Portfolio Photo">
+    <meta name="description" content="Andreas Kokkinos Portfolio - Cybersecurity, Software Development, and IT Solutions.">
+    <meta property="og:title" content="Andreas Kokkinos Portfolio">
+    <meta property="og:description" content="Aspiring Cybersecurity Specialist, Software Developer, and IT Enthusiast.">
+    <meta property="og:image" content="img/IMG_5576.JPG">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+      (function() {
+        try {
+          var mode = localStorage.getItem('theme-mode') || 'dark';
+          if (mode === 'dark') {
+            document.documentElement.classList.add('dark-mode');
+            document.body.classList.add('dark-mode');
+          } else {
+            document.documentElement.classList.remove('dark-mode');
+            document.body.classList.remove('dark-mode');
+          }
+        } catch(e) {}
+      })();
+    </script>
+</head>
+<body>
+    <nav class="navbar glass">
+        <div class="burger" id="burger" aria-label="Open menu" tabindex="0">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul id="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="works.html">Works</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" aria-label="Toggle dark/light mode" tabindex="0">🌙</button>
+    </nav>
+    <main>
+        <div class="binary-bg"></div>
+        <div class="hero-content glass">
+            <div class="main-picture-container">
+                <img src="img/IMG_5576.JPG" alt="Portrait of Andreas Kokkinos smiling in a blue shirt" class="main-picture" />
+            </div>
+            <h1 class="hero-title">Andreas Kokkinos</h1>
+            <h2 class="hero-subtitle">Aspiring Cybersecurity Specialist</h2>
+            <p class="hero-intro">Welcome to my portfolio! I’m passionate about technology, security, and building solutions
+                 that make a difference. Explore my work and feel free to get in touch!</p>
+            <p class="hero-tagline">Hi, I’m Andreas Kokkinos — a passionate and driven Computer Science student with 
+                a diploma in Networks & Telecommunications and a strong focus on cybersecurity. 
+                My journey blends hands-on technical expertise in networking, software development, 
+                and IT support with an ambition to pursue a Master’s in Cybersecurity.<br><br>I have experience developing 
+                modern applications, managing secure networks, and delivering practical IT solutions in both academic and
+                 professional settings. From building user-friendly apps like TaxiEase to creating healthcare-focused platforms 
+                 like UroStentTracker, I enjoy turning complex ideas into efficient, functional systems.<br><br>With certifications 
+                 in AWS, network security, IoT, and AI tools, I’m constantly expanding my skill set to stay ahead in the fast-evolving 
+                 tech landscape. My ultimate goal is to combine my technical knowledge and problem-solving mindset to protect and 
+                 enhance digital environments.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/andreas-kokkinos-827755295/" target="_blank" aria-label="LinkedIn">
+                    <img src="img/linkedin.svg" alt="LinkedIn logo" />
+                </a>
+                <a href="https://github.com/AKillshot" target="_blank" aria-label="GitHub">
+                    <img src="img/github.svg" alt="GitHub logo" />
+                </a>
+                <a href="https://www.instagram.com/_.kokkinos__/" target="_blank" aria-label="Instagram">
+                    <img src="img/instagram.svg" alt="Instagram logo" />
+                </a>
+                <a href="cv/CV_ANDREAS_KOKKINOS_EN.pdf" target="_blank" class="cv-link" aria-label="Download CV (English)">
+                    <img src="img/edit.svg" alt="Download CV in English" class="cv-icon" />
+                </a>
+            </div>
+        </div>
+        <footer class="footer">
+    <div class="footer-content">
+        <div class="footer-email">
+            <a href="mailto:andreaskokk007@gmail.com" class="footer-email-link">
+                <img src="img/arrow-down.svg" alt="Email" class="footer-email-icon" />
+                <span class="footer-email-text">andreaskokk007@gmail.com</span>
+            </a>
+        </div>
+        <div class="footer-copy">
+            &copy; 2025 Andreas Kokkinos. All rights reserved.
+        </div>
+    </div>
+</footer>
+</main>
+<script src="js/theme.js"></script>
+</body>
+</html>
